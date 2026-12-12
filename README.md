@@ -11,8 +11,8 @@
 <div align="center">
   <a href="https://saiff.cyou"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF&borderColor=FFFFFF" alt="Portfolio" /></a>
   <a href="https://github.com/sv1ffff"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF&borderColor=FFFFFF" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/sv1.dev"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF&borderColor=FFFFFF" alt="Instagram" /></a>
-  <a href="mailto:s@svif.cloud"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF&borderColor=FFFFFF" alt="Email" /></a>
+  <a href="https://instagram.com/httpsvif"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF&borderColor=FFFFFF" alt="Instagram" /></a>
+  <a href="mailto:santadisx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF&borderColor=FFFFFF" alt="Email" /></a>
 </div>
 
 ---
