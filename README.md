@@ -3,13 +3,13 @@
   
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=Full-Stack+Software+Engineer;Modern+Web+Architect;Distributed+Systems+Engineer" alt="Saif Fikry" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=800&lines=Full-Stack+Software+Engineer;Modern+Web+Architect;Distributed+Systems+Engineer" alt="Saif Fikry" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://svif.cloud"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF&borderColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="https://saiff.cyou"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF&borderColor=FFFFFF" alt="Portfolio" /></a>
   <a href="https://github.com/sv1ffff"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF&borderColor=FFFFFF" alt="GitHub" /></a>
   <a href="https://www.instagram.com/sv1.dev"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF&borderColor=FFFFFF" alt="Instagram" /></a>
   <a href="mailto:s@svif.cloud"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF&borderColor=FFFFFF" alt="Email" /></a>
@@ -50,21 +50,22 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sv1ffff&show_icons=true&theme=dark&hide_border=false&border_color=333333&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sv1ffff&show_icons=true&theme=dark&hide_border=false&border_color=333333&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sv1ffff&theme=dark&background=000000&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideTitle=FFFFFF&hide_border=false" width="48%" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sv1ffff&layout=compact&theme=dark&hide_border=false&border_color=333333&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" width="48%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sv1ffff&layout=compact&theme=dark&hide_border=false&border_color=333333&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" width="48%" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://svif.cloud"><img src="https://img.shields.io/badge/START_A_PROJECT-000000?style=for-the-badge&logo=mail.ru&logoColor=FFFFFF" alt="Contact" /></a>
+  <a href="https://saiff.cyou"><img src="https://img.shields.io/badge/START_A_PROJECT-000000?style=for-the-badge&logo=mail.ru&logoColor=FFFFFF" alt="Contact" /></a>
 </div>
 
 <br>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=100&section=footer" width="100%" />
 </div>
+
