@@ -54,7 +54,10 @@ Small browser-first utilities. Each one does a single job and keeps your files o
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://jadhr.saiff.cyou"><img src="assets/cards/jadhr.jpg" alt="Jadhr — Arabic root explorer over the open Aramuoz dictionary: 3,700 roots, 26,863 words" width="100%"></a></td><td width="50%" valign="top"><a href="https://musahih.saiff.cyou"><img src="assets/cards/musahih.jpg" alt="Musahih — Arabic proofreader: upload a notebook page, get every correction with its reason" width="100%"></a></td>
+<td width="50%" valign="top"><a href="https://jadhr.saiff.cyou"><img src="assets/cards/jadhr.jpg" alt="Jadhr — Arabic root explorer over the open Arramooz dictionary: 3,700 roots, 26,863 word" width="100%"></a></td><td width="50%" valign="top"><a href="https://musahih.saiff.cyou"><img src="assets/cards/musahih.jpg" alt="Musahih — Arabic proofreader: upload a notebook page, get every correction with its reason" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://rezq.saiff.cyou"><img src="assets/cards/rezq.jpg" alt="Rezq — Daily freelance job journal: scored matches, budget and duration, and a ready Ar" width="100%"></a></td><td width="50%"></td>
 </tr>
 </table>
 
