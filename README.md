@@ -1,71 +1,81 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=250&section=header&text=Saif%20Fikry&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=000000" width="100%" />
-  
-  <br>
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=800&lines=Full-Stack+Software+Engineer;Modern+Web+Architect;Distributed+Systems+Engineer" alt="Saif Fikry" />
+  <img src="assets/hero.gif" width="100%" alt="Saif Fikry, full stack developer in Damietta, Egypt">
 </div>
 
-<br/>
-
-<div align="center">
-  <a href="https://saiff.cyou"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF&borderColor=FFFFFF" alt="Portfolio" /></a>
-  <a href="https://github.com/sv1ffff"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF&borderColor=FFFFFF" alt="GitHub" /></a>
-  <a href="https://instagram.com/httpsvif"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF&borderColor=FFFFFF" alt="Instagram" /></a>
-  <a href="mailto:santadisx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF&borderColor=FFFFFF" alt="Email" /></a>
-</div>
+<p align="center">
+  <a href="https://wa.me/201200651813"><b>WhatsApp</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/httpsvif"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sv1f"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:santadisx@gmail.com"><b>Email</b></a>
+</p>
 
 ---
 
-### About Me
-* **Full-Stack Software Engineer** and **Web Architect** based in Egypt.
-* Specialized in designing high-throughput web applications, resilient backend architectures, and modern user interfaces.
-* Focused on building end-to-end TypeScript solutions, cloud-native deployments, and distributed systems.
-* **Core Competencies:**
-  * **Scalable Web Systems:** Engineering low-latency web platforms with Next.js and NestJS.
-  * **API & Systems Design:** Building resilient RESTful services, microservices, and asynchronous message queues.
-  * **Database Architecture:** Designing optimized schemas, caching layers, and high-availability database pipelines.
+## I'm Saif
 
-### Tech Stack
+Full stack developer in Damietta, Egypt, and the founder of **SV1 Development**. I build Arabic-first products end to end: the storefront, the dashboard behind it, the API and the deploy. Next.js, TypeScript and Cloudflare are home; Node, Firebase and Tailwind fill in the rest.
 
-<div align="center">
-  <!-- Core Languages -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" />
-    <br><br>
-    <!-- Frontend -->
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux,vite&theme=dark" />
-    <br><br>
-    <!-- Backend -->
-    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,postman&theme=dark" />
-    <br><br>
-    <!-- Databases & ORMs -->
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,supabase,firebase&theme=dark" />
-    <br><br>
-    <!-- DevOps & Cloud -->
-    <img src="https://skillicons.dev/icons?i=docker,cloudflare,vercel,linux,git,github,nginx&theme=dark" />
-  </a>
-</div>
+Fifty-plus projects shipped, most of them client work that stays private. Everything below is live and maintained by me.
 
-### GitHub Analytics
+## Selected work
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sv1ffff&show_icons=true&theme=dark&hide_border=false&border_color=333333&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sv1ffff&theme=dark&background=000000&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideTitle=FFFFFF&hide_border=false" width="48%" alt="GitHub Streak" />
-</div>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://ronqa.store"><img src="assets/cards/ronqa.jpg" alt="Ronqa — Storefront for a Damietta beauty brand: skincare, makeup and fragrance, with the" width="100%"></a></td><td width="50%" valign="top"><a href="https://yoreel.fun"><img src="assets/cards/yoreel.jpg" alt="YoReel — Streaming platform for films, series and anime, plus the Android app that ships " width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://manhajx.online"><img src="assets/cards/manhajx.jpg" alt="ManhajX — Arabic learning platform with 760+ courses and 20k lessons, built for slow conne" width="100%"></a></td><td width="50%" valign="top"><a href="https://seoforge.saiff.cyou"><img src="assets/cards/seoforge.jpg" alt="SEOForge — npm library that writes your sitemap, robots, llms.txt and JSON-LD from one conf" width="100%"></a></td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sv1ffff&layout=compact&theme=dark&hide_border=false&border_color=333333&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" width="48%" alt="Top Languages" />
-</div>
+## Tools I built and use daily
 
-<br>
+Small browser-first utilities. Each one does a single job and keeps your files on your machine.
 
-<div align="center">
-  <a href="https://saiff.cyou"><img src="https://img.shields.io/badge/START_A_PROJECT-000000?style=for-the-badge&logo=mail.ru&logoColor=FFFFFF" alt="Contact" /></a>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://focus.saiff.cyou"><img src="assets/cards/focus.jpg" alt="Focus — Pomodoro timer with tasks and weekly stats. No accounts, no server." width="100%"></a></td><td width="50%" valign="top"><a href="https://pdf.saiff.cyou"><img src="assets/cards/pdf.jpg" alt="pdf — Merge, split, reorder, compress and convert PDFs in the browser." width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://qr.saiff.cyou"><img src="assets/cards/qr.jpg" alt="qr — QR codes for links, text and Wi-Fi, exported as PNG or SVG." width="100%"></a></td><td width="50%" valign="top"><a href="https://img.saiff.cyou"><img src="assets/cards/img.jpg" alt="img — Compress and resize images without uploading them anywhere." width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://time.saiff.cyou"><img src="assets/cards/time.jpg" alt="time — One meeting hour across every city, with working hours marked." width="100%"></a></td><td width="50%" valign="top"><a href="https://margin.saiff.cyou"><img src="assets/cards/margin.jpg" alt="Margin — Notes that keep every save, shareable with one link." width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://tint.saiff.cyou"><img src="assets/cards/tint.jpg" alt="Tint — Palettes from a single colour, with WCAG contrast checks." width="100%"></a></td><td width="50%" valign="top"><a href="https://ledger.saiff.cyou"><img src="assets/cards/ledger.jpg" alt="Ledger — Quotes with line items and tax, printed as a clean A4 sheet." width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://sift.saiff.cyou"><img src="assets/cards/sift.jpg" alt="Sift — Arabic and English text cleanup: invisible characters, diacritics, digits." width="100%"></a></td><td width="50%" valign="top"><a href="https://brace.saiff.cyou"><img src="assets/cards/brace.jpg" alt="Brace — JSON format, validate and structural diff, with the real error position." width="100%"></a></td>
+</tr>
+</table>
 
-<br>
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=100&section=footer" width="100%" />
-</div>
+## More builds
 
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jadhr.saiff.cyou"><img src="assets/cards/jadhr.jpg" alt="Jadhr — Arabic root explorer over the open Aramuoz dictionary: 3,700 roots, 26,863 words" width="100%"></a></td><td width="50%" valign="top"><a href="https://musahih.saiff.cyou"><img src="assets/cards/musahih.jpg" alt="Musahih — Arabic proofreader: upload a notebook page, get every correction with its reason" width="100%"></a></td>
+</tr>
+</table>
+
+## Stack
+
+| Layer | What I reach for |
+| :--- | :--- |
+| Front end | Next.js · React · TypeScript · Tailwind |
+| Back end | Node · Cloudflare Workers · Firebase |
+| Data | Cloudflare D1 · Firestore · PostgreSQL |
+| Ship | Cloudflare Pages · Workers · GitHub Actions |
+
+## Say hello
+
+<p>
+  <a href="https://wa.me/201200651813">WhatsApp</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/httpsvif">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sv1f">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:santadisx@gmail.com">Email</a>
+</p>
+
+Arabic-first storefront, a study platform, or the admin panel nobody wants to build — WhatsApp is the fastest way to reach me.
+
+<sub>Screenshots are from the live sites. Client work that is not public is left out on purpose.</sub>
