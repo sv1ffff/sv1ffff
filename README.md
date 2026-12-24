@@ -15,7 +15,7 @@
 
 Full stack developer in Damietta, Egypt, and the founder of **SV1 Development**. I build Arabic-first products end to end: the storefront, the dashboard behind it, the API and the deploy. Next.js, TypeScript and Cloudflare are home; Node, Firebase and Tailwind fill in the rest.
 
-Fifty-plus projects shipped, most of them client work that stays private. Everything below is live and maintained by me.
+100+ projects shipped, most of them client work that stays private. Everything below is live and maintained by me.
 
 ## Selected work
 
