@@ -60,12 +60,12 @@ Small browser-first utilities. Each one does a single job and keeps your files o
 
 ## Stack
 
-| Layer | What I reach for |
+| | |
 | :--- | :--- |
-| Front end | Next.js · React · TypeScript · Tailwind |
-| Back end | Node · Cloudflare Workers · Firebase |
-| Data | Cloudflare D1 · Firestore · PostgreSQL |
-| Ship | Cloudflare Pages · Workers · GitHub Actions |
+| Frontend | Next.js · React · TypeScript · Tailwind CSS · HTML5/CSS3 |
+| Backend | Node.js · Express · REST APIs · JWT · OAuth · Better Auth |
+| Databases | PostgreSQL · MySQL · MongoDB · Firebase · Redis |
+| Servers & cloud | AWS EC2 (VPS) · Ubuntu Linux · nginx · Docker · SSH · SSL · Automated backups · Cloudflare Pages/Workers · Git/GitHub |
 
 ## Say hello
 
