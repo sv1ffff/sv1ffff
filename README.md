@@ -1,6 +1,4 @@
-# Saif Fikry
-
-Full stack developer · Damietta, Egypt
+<img src="assets/banner.gif" alt="Saif Fikry, full stack developer, Damietta, Egypt" width="100%" />
 
 I build web apps end to end: the interface, the API behind it, and the deploy. Next.js and TypeScript most days, with Node, PostgreSQL and Cloudflare underneath.
 
