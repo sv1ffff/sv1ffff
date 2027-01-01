@@ -29,7 +29,7 @@ I run Ostrevon, a small software studio in Damietta. Most of what we ship is Ara
 - **[Acadmya](https://acadmya.store)**: electronics store with its own admin panel, live stock and order handling. Next.js, TypeScript, Tailwind, Firebase.
 - **[YoReel](https://yoreel.fun)**: movie and series streaming site with Android and Windows apps, accounts, playlists and offline downloads. React, Vite, Turso, Cloudflare.
 - **[ManhajX](https://manhajx.online)**: free Arabic course platform with 700+ curated playlists. Next.js, Firebase.
-- **[Stockroom](https://stockroom.saiff.cyou)** and **[Queue](https://queue.saiff.cyou)**: shop inventory and clinic booking, backend and dashboard. NestJS, Prisma, PostgreSQL, Redis, GraphQL.
+- **[Stockroom](https://stockroom.saiff.cyou)** and **[Raqib](https://raqib.saiff.cyou)**: shop inventory and clinic booking, backend and dashboard. NestJS, Prisma, PostgreSQL, Redis, GraphQL.
 - **[seoforge](https://seoforge.saiff.cyou)**: npm library for sitemaps, robots.txt, JSON-LD and live-site audits.
 
 Smaller browser tools and the rest of the shelf are on [saiff.cyou](https://saiff.cyou).
